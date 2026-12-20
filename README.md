@@ -15,3 +15,4 @@ A list of awesome Claude Code lists.
 | [awesome-claude-code](https://github.com/LangGPT/awesome-claude-code) | Resources, projects, prompts, agents, and commands (bilingual EN/CN) |
 | [awesome-claude-code-config](https://github.com/Mizoreww/awesome-claude-code-config) | Production-ready configuration with self-improvement loop and multi-language rules |
 | [awesome-claude-code-sub-agents](https://github.com/supatest-ai/awesome-claude-code-sub-agents) | Collection of specialized sub-agents |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
